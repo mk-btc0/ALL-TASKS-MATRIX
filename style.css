@@ -1,0 +1,143 @@
+body {
+    font-family: 'Consolas', 'Courier New', monospace;
+    background-color: #0d1117; 
+    color: #c9d1d9;
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+  
+    text-shadow: 0 0 1px rgba(139, 233, 253, 0.5); 
+}
+
+
+header {
+    background-color: #161b22; 
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 2px solid #30363d;
+    box-shadow: 0 0 15px rgba(0, 150, 255, 0.2);
+}
+
+header h1 {
+    font-size: 3em;
+    margin: 10px 0;
+    letter-spacing: 2px;
+}
+
+
+.code-line {
+    text-align: left;
+    max-width: 1100px;
+    margin: 0 auto 15px auto;
+    font-size: 0.9em;
+    padding: 5px 0;
+}
+.prompt {
+    color: #4CAF50; 
+    font-weight: bold;
+}
+.command {
+    color: #8be9fd; 
+}
+
+
+.neon-text {
+    color: #a9fef7; 
+    text-shadow: 0 0 5px #8be9fd, 0 0 10px #8be9fd, 0 0 20px #8be9fd;
+}
+
+.status-ok {
+    color: #4CAF50; 
+    font-weight: bold;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.task-category {
+    background-color: #161b22;
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    border: 1px solid #30363d;
+}
+
+.task-category h2 {
+    color: #8be9fd; 
+    border-bottom: 1px dashed #30363d;
+    padding-bottom: 10px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    font-weight: normal;
+}
+.category-icon {
+    color: #50fa7b; 
+}
+
+.button-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.task-button {
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-align: center;
+    flex-basis: calc(25% - 10px); 
+    min-width: 200px;
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.1s;
+    border: 1px solid transparent;
+}
+
+
+.task-button.ready {
+    background-color: #1e3a24; 
+    color: #50fa7b; 
+    border-color: #50fa7b;
+    box-shadow: 0 0 5px rgba(80, 250, 123, 0.4); 
+}
+
+.task-button.ready:hover {
+    background-color: #27472d;
+    box-shadow: 0 0 10px #50fa7b;
+    transform: translateY(-2px);
+}
+
+
+.task-button.waiting {
+    background-color: #242424; 
+    color: #808080; 
+    border-color: #3d3d3d;
+    cursor: default;
+}
+
+.task-button.waiting:hover {
+    background-color: #242424;
+    box-shadow: none;
+    transform: none;
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 1px solid #30363d;
+    color: #6e7681;
+    font-size: 0.9em;
+}
+
+footer a {
+    color: #8be9fd; 
+    text-decoration: none;
+}
+footer a:hover {
+    text-decoration: underline;
+}
